@@ -243,8 +243,7 @@ Seluruh skenario pengujian di atas dinyatakan **berhasil** sesuai dengan hasil y
 | **Fabya Najwa Azhari** | Sistem Informasi |
 
 **Institusi:** Sekolah Tinggi Teknologi Informasi NIIT I-Tech
-**Mata Kuliah:** PPW (Perancangan dan Pemrograman Web) & PPWL (Perancangan dan Pemrograman Web Lanjut)
-**Dosen Pembimbing:** Anjeng Puspita Ningrum, S.Kom & Desi Sihamita, S.Kom
+**Mata Kuliah:** Aplikasi Nirkabel** Desi Sihamita, S.Kom
 
 ---
 
